@@ -1,0 +1,2 @@
+# RAG-Retrieval-Augmented-Generation-APPLICATION-
+This project builds a system where you upload a PDF The text inside the pdf is Extracted text is broken into chunks for efficient retrieval these chunks are stored as vectors in db,when the user ask the questions,the system finds the most relevant chunks send them to a language model and generates a context based answers this workflow is called RAG
